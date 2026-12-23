@@ -1,0 +1,6 @@
+{
+  "name": "Aura",
+  "description": "A fluid dark-mode custom phone UI and launcher with animated telemetry widgets, quick system controls, and custom app folders.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

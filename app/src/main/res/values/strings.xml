@@ -1,0 +1,28 @@
+<resources>
+    <string name="app_name">Aura</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_apps">Apps</string>
+    <string name="nav_controls">Controls</string>
+    <string name="search_apps_hint">Search installed apps…</string>
+    <string name="search_clear">Clear search</string>
+    <string name="customize_title">Aura Studio</string>
+    <string name="theme_mode_dark">Obsidian</string>
+    <string name="theme_mode_amoled">AMOLED</string>
+    <string name="theme_mode_light">Daylight</string>
+    <string name="temp_unit_c">°C</string>
+    <string name="temp_unit_f">°F</string>
+    <string name="battery_label">Battery</string>
+    <string name="cpu_label">CPU</string>
+    <string name="thermal_restricted">Sensor locked</string>
+    <string name="thermal_status_label">Thermal status</string>
+    <string name="write_settings_banner">Enable system brightness &amp; rotation write access for direct hardware control.</string>
+    <string name="grant_access">Enable</string>
+    <string name="new_folder">New folder</string>
+    <string name="manage_folders">Folders</string>
+    <string name="no_apps_found">No matching apps</string>
+    <string name="no_apps_found_hint">Try a different keyword or switch folder filter.</string>
+    <string name="empty_folder_title">Empty folder</string>
+    <string name="empty_folder_hint">Long-press any app in All Apps to move it here.</string>
+    <string name="default_launcher_title">Set Aura as Home</string>
+    <string name="default_launcher_subtitle">Make this your default daily phone interface</string>
+</resources>
